@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gob"]={"gobin":[349979],"gobind":[684390,73397,1364611],"gobeda":[866603],"gobori":[885281,544588],"gobir":[1286705],"gobijan":[1390898,812671],"goburojan":[1414538],"goborojan":[1486226,691792,2936],"gobila":[1530039],"gobobi":[1818519],"gobejan":[1911583],"gobojan":[2084368],"gobira":[2113265,8004,1405,17896],"gobor":[2209855]};

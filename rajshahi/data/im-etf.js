@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:etf"]={"etful":[506367],"etfunesa":[535022]};

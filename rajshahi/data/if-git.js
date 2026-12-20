@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:git"]={"gita":[111491,1822849],"giten":[174168],"gitonoji":[1537640],"gitu":[1703747],"gitis":[1845227],"gitar":[2212473]};

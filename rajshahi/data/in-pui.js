@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pui"]={"puit":[615298],"puita":[2196162]};

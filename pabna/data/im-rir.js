@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rir"]={"rirura":[1411600]};

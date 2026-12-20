@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pag"]={"pageja":[111195],"pagol":[463630,652712,110551,991],"pagolodasi":[1379692,370798],"pagisi":[1395552],"pagisa":[1395570],"pagiji":[1518072],"pagija":[1919974,217529],"pagoli":[2015633]};

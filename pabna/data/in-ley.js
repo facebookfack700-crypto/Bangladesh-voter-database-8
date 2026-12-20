@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ley"]={"leya":[1142055,1073408]};

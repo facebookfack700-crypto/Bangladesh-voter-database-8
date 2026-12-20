@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tag"]={"tagodirul":[530976],"tagir":[932082],"tagadogir":[1554058],"tagatogiri":[1556234,41132],"tagadogibi":[1593236],"tagadogiri":[1593290,662,134,3338,10631,20,2,76,502,527,63,10852,208227],"tagad":[1620043],"tagadiri":[1627894],"tagodogiri":[1741561],"tagar":[1879663],"tagadagori":[1964217]};

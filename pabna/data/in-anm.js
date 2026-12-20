@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:anm"]={"anmbojolul":[473583],"anm":[1107997,292769,65054,268469,225890,8487,229682,27469,2075,45400],"anmsorif":[2222171],"anmfirojiferodos":[2281369]};

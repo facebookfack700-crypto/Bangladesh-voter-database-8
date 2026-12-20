@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:spe"]={"speratus":[495965,31,713,146144,393002]};

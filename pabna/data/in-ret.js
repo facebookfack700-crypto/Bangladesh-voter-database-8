@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ret"]={"reton":[274534,596852],"retn":[1314000],"retu":[1531021,119834],"reti":[2201288]};

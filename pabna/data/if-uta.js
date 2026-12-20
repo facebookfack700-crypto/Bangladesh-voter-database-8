@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uta"]={"utar":[1617197,112568]};

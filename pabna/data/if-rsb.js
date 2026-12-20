@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rsb"]={"rsbogiy":[526003,1326032]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rap"]={"rapod":[58226,8,175853,77],"raposand":[315757],"rapoban":[315943,785116],"raposan":[1070050]};

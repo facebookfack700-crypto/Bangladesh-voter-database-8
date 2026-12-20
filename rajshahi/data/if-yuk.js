@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yuk"]={"yukt":[1987342]};

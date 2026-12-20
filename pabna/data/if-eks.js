@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eks"]={"eksendar":[871430,6],"eksen":[2182320]};

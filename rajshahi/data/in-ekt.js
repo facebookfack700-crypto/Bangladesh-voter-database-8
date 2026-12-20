@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ekt"]={"ekton":[1642813],"ektesan":[1924650]};

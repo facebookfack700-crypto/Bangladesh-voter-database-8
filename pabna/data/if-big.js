@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:big"]={"bigo":[767621],"biga":[985585,241134,12],"bigasat":[1365463],"bigosad":[1583060]};

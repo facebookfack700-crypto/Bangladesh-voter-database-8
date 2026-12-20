@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:edr"]={"edrak":[1227856]};

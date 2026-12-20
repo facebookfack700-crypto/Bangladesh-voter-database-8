@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:keh"]={"kehir":[1557704]};

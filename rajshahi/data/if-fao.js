@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fao"]={"faoyatur":[306983,27380]};

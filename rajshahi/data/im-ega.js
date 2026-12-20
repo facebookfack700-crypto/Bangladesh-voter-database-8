@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ega"]={"eganur":[242432,4,9,476]};

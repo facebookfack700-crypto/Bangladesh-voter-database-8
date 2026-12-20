@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fui"]={"fuira":[1880181,304484,4160,2025,222],"fuinal":[2052596]};

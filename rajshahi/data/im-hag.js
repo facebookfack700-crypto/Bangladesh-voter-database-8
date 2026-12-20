@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hag"]={"hagod":[1125265],"hagidok":[2264575,424]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:suo"]={"suokotara":[76404],"suomita":[1188349],"suoyad":[1302674],"suo":[1735529]};

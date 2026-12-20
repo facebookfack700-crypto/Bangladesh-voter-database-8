@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:emt"]={"emtojamel":[511434],"emti":[2046592]};

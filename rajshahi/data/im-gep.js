@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gep"]={"gepimon":[818235,845293]};

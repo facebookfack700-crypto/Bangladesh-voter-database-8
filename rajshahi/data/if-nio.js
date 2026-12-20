@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nio"]={"nior":[812607,904875],"niom":[1651241],"niob":[2048253],"nion":[2171211]};

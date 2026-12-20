@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fej"]={"fejidari":[433147,50],"fejur":[439368],"fejidar":[1291125,117448],"fejor":[1568807],"feju":[2016470],"fejodar":[2218928]};

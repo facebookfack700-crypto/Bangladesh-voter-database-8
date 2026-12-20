@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hsi"]={"hsi":[1537014]};

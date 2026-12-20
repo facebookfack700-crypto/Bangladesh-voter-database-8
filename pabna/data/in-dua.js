@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dua"]={"dual":[2257881]};

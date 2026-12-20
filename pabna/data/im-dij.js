@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dij"]={"dijan":[1012055,45,740,24355,119816,1102806],"dijaron":[1303824]};

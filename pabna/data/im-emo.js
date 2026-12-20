@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:emo"]={"emodadun":[154835,445660],"emonejan":[954829],"emosiron":[1113582],"emodad":[1333905],"emobena":[1357436],"emodadul":[2164156]};

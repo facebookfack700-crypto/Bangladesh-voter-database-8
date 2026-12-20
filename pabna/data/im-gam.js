@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gam"]={"gamiya":[840548],"gami":[947526,166886],"gamej":[1137183]};

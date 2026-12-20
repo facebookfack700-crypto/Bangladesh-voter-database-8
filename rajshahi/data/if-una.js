@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:una"]={"unah":[1364332],"una":[1610387,137760,155974],"unata":[1656803],"unayet":[1675560]};

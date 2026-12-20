@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ine"]={"inera":[299039,101887],"inem":[510550,35042],"ineka":[1019666],"inesa":[1977159]};

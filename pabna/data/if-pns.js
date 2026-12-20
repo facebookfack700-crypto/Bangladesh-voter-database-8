@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pns"]={"pns":[2222472]};

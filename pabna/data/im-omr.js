@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:omr"]={"omritojan":[658990],"omrit":[728153,726727,422315],"omriya":[730124],"omrikabala":[796900,2],"omrita":[890384,335298,356294,14,857]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tie"]={"tiem":[145627,408187,237366,634071,740587],"tie":[617354],"tiemabdul":[1179210]};

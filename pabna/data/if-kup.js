@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kup"]={"kupal":[132018],"kupay":[241155],"kupan":[939916],"kupa":[1113411],"kupora":[1316026],"kupi":[1501429],"kupon":[1739680,8510],"kupen":[1863130],"kupei":[2114223]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:esu"]={"esun":[1943486],"esup":[2049452,36297]};

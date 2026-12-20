@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dba"]={"dbarik":[505360],"dbara":[731834,1474866,95817],"dbarayej":[1249031]};

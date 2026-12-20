@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gil"]={"gilimon":[141190,411],"gili":[344928],"gilati":[345347,83219],"gilasomoni":[361371],"gilamon":[478307],"gilosar":[802340,428022],"gilema":[1804393],"gilojira":[2099565],"gilosuyara":[2113223],"gilisuyar":[2113439],"gilon":[2113709],"gil":[2118430]};

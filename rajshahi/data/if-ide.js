@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ide"]={"idel":[78388,1167875],"iden":[1777040]};

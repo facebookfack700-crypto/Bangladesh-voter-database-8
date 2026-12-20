@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nud"]={"nudin":[493479,16498,1257795,108454],"nudur":[1154093],"nuday":[2039069]};

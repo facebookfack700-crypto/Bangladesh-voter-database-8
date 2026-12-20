@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fop"]={"fopir":[1454346,659362]};

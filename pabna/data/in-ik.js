@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ik"]={"ik":[30735,395527]};

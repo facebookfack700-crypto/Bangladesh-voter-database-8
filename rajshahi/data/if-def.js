@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:def"]={"defor":[2013583,2,6,4,4,6,6,102]};

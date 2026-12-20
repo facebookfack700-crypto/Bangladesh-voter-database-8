@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ngo"]={"ngomo":[545537,1198074],"ngomrit":[1259335,330216],"ngolang":[2151696]};

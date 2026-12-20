@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:agr"]={"agres":[54859],"agrosi":[142297,130553]};

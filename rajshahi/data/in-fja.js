@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fja"]={"fjalani":[102938,1274500,52259,371027,474594],"fjamoli":[325729],"fjansi":[502686,52729],"fjalaton":[515077],"fjayaj":[702102],"fjamas":[1050016],"fjalo":[1159303],"fjamali":[1652285],"fjameli":[1714712],"fjami":[1940265]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hda"]={"hdar":[811505,4,2,1045138,12]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:afm"]={"afm":[481369,52182,21223,7021,72197,308622],"afmo":[561699],"afmtofajol":[634146]};

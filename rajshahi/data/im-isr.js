@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:isr"]={"isral":[563211,99970,360,6],"israfun":[1790203]};

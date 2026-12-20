@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:efk"]={"efkemomotaj":[2269165]};

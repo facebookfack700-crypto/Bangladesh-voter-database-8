@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:inj"]={"injil":[274430,60711],"injat":[1021608],"injarul":[1091293,546822],"injal":[1994598],"injaj":[2030450],"injila":[2214120]};

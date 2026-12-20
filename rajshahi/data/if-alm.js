@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:alm"]={"almamun":[90416,405635,262911,48885,67670,128656,399607,853573],"almustad":[485693],"almamunorosid":[488061],"almahomud":[516007,12476,41831,19075,29665,440794],"almasud":[566938],"almojid":[571041],"almasum":[590114],"almahabub":[615990],"almobarok":[617774],"almaruf":[651050],"almamunor":[1149257]};

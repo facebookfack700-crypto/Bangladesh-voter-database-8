@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fki"]={"fkir":[277120,585914]};

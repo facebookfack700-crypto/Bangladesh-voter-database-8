@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ley"]={"leyakot":[279369,526328,626063,314818,2,2,2,277233],"leyaji":[295100],"leyajot":[479005],"leyaj":[926439,574351,19446],"leyataj":[1441245],"leyala":[1701481],"leyeb":[1916285]};

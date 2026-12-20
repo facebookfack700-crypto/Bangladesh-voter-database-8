@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:det"]={"deta":[639419,2,493531],"detina":[1962101,344,56]};

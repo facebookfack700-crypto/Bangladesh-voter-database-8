@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gaf"]={"gafurunesa":[273817],"gafiron":[435932],"gafofar":[540442,162301,48737,218496],"gafar":[580009,8943,147848,26440,84,154009],"gafuran":[691938,3056],"gafijan":[874641]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:edo"]={"edoyard":[1048322,100122,25940],"edoban":[1488366],"edon":[1600122],"edoboket":[1749995],"edoyad":[2109842]};

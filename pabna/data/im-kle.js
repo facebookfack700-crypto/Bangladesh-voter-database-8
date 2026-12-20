@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kle"]={"klera":[1047139],"klenominotina":[1511383],"klemetina":[1511386],"klemenotin":[1512008]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lep"]={"lepali":[1414835],"lepurojan":[1634911],"lepotar":[2150950,8675]};

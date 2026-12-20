@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dim"]={"dimudin":[768406],"dimodin":[768488,284330,156167,275862],"dimridha":[1162663],"dimodi":[1215358]};

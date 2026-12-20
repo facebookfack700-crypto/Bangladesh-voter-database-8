@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sug"]={"sugar":[39345,1579],"sugon":[185615],"sugodeb":[185762,516920],"sugrib":[185963],"suga":[253177,634,877361,170,20043],"sugol":[601016],"sugonam":[1369679],"sugit":[2170248]};

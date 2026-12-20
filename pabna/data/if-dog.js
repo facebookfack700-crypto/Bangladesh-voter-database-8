@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dog"]={"dogindr":[761429],"dogoles":[1130763],"dogil":[1617577,302780],"dogir":[2288874]};

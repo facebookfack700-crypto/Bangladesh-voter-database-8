@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tia"]={"tiaem":[554677,34341,98784,46147,559],"tiaemhelal":[589143],"tiaemabdur":[733957],"tialom":[1115223,3655]};

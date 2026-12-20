@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ete"]={"etem":[662136,8,1174416],"etemudin":[2113603,16,60]};

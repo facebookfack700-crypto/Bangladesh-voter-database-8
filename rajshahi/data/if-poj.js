@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:poj"]={"pojol":[65620],"pojobura":[95746],"pojem":[202938],"pojijar":[382981],"pojula":[383229],"pojir":[543258,678102],"pojimudin":[853359],"pojodar":[1478794],"pojor":[1510718,529691],"pojon":[1607565],"pojar":[1614328,75],"pojur":[2231816]};

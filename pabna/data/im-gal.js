@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gal"]={"galejan":[940082],"galima":[2067258,176515,331,4859,2081]};

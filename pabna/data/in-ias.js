@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ias"]={"iasomin":[205830,1618667]};

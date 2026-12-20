@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:alg"]={"algaji":[670478],"algalib":[770419,2]};

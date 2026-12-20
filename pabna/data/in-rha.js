@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rha"]={"rhali":[2260387,8]};

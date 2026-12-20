@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pom"]={"pomrit":[898405],"pomo":[940518],"pomanik":[1287936,1024872],"pomi":[1359987,22593],"poma":[1491158,2,2,4],"pomah":[1994429]};

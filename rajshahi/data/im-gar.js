@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gar"]={"gar":[219538],"garod":[225532],"garojiya":[319428,628,118],"garijon":[337309],"garobala":[411040],"gari":[487853],"garojan":[874647],"garibun":[1092409],"garibonesa":[1092627],"garejan":[1166963],"garomi":[1813307],"garosi":[1864658],"garijan":[2231289]};

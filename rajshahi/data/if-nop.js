@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nop"]={"nopal":[360005],"nopoliyan":[532310],"nopendronath":[1052987],"noposer":[1160996],"nopir":[1406522,192801,100556,48975,79016,22425,89568,66354,110614],"noparot":[1656653],"nopur":[1679455,39494],"nopendr":[1696128],"nopen":[1696148],"noper":[1998447],"nopi":[2116881],"nopil":[2210086]};

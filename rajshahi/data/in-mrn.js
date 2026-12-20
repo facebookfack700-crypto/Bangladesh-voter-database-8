@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mrn"]={"mrng":[550088,15326,1042,322,61889]};

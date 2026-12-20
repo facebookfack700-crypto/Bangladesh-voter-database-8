@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jih"]={"jihaton":[201417],"jiharun":[571266,1462546],"jihana":[627563],"jiheda":[1744366],"jiharon":[1911517,125530],"jihorul":[2207245]};

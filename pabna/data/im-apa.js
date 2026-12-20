@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:apa"]={"apali":[610389,63823],"apajan":[1379594],"apana":[1606827],"apalasa":[1755640],"apaton":[2016377,226748,66,210]};

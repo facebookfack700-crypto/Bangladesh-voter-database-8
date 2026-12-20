@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:num"]={"numanur":[90771],"numili":[96916],"numisa":[357945],"numid":[470783],"numojan":[471105],"numorat":[485804],"numan":[545893,496283,135281,67831,169335,68008,78850],"numita":[718836,556669],"numani":[1285017],"numar":[1583434],"numaya":[1685100,101661]};

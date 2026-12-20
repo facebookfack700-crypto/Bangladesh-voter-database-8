@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kna"]={"knana":[1180575]};

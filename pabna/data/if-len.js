@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:len"]={"lenard":[29534],"lenin":[470466,17],"lenur":[817042],"lendu":[1131119],"lentu":[1656298,96705,310000]};

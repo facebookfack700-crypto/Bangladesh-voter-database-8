@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:utb"]={"utbatul":[355205,367]};

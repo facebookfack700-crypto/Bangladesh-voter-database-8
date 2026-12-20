@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ime"]={"imerot":[63169],"imem":[479483,999080],"imen":[936824,1296910]};

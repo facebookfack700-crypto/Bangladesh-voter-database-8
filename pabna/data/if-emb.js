@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:emb"]={"embodiujaman":[115977],"embor":[1001059]};

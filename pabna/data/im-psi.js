@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:psi"]={"psi":[646918,44,215112],"psijan":[1379032,572598,176342]};

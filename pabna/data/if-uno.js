@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uno"]={"unobi":[150605],"unojer":[154275],"unosad":[204374],"unotaj":[624990],"unojaman":[962235],"unoti":[1181283],"unobikan":[2280058]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:koi"]={"koimudin":[202607,93109,49,451945,141378,9465,310841],"koij":[468812],"koimodin":[1675853,265853]};

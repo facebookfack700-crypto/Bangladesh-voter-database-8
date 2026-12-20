@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sau"]={"sauliya":[213586],"saunojera":[226435],"sauni":[235692,47,40,36],"saur":[253910],"sauri":[336244,87581,161,21477],"saudun":[588670],"saudiya":[596071,1425174],"sauda":[633494,2,156630,226],"sauli":[749565],"saufa":[891105,270],"saujan":[1721960],"saunihar":[1916703]};

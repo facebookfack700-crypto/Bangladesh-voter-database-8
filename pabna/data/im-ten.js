@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ten"]={"tenotijan":[1035383],"tena":[1042472,8770],"tenuron":[1499502],"tenit":[1514225],"tenoji":[2205454],"tenu":[2289049,2986]};

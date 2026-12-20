@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lga"]={"lgan":[775816,1]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sbi"]={"sbidhi":[345764],"sbibonath":[1104281]};

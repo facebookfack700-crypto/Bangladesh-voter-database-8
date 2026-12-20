@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rmr"]={"rmrimu":[494574]};

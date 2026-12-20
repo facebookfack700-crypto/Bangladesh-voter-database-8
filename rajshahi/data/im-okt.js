@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:okt"]={"oktoson":[483447,291814,1209,236071],"oktason":[1206236,437025]};

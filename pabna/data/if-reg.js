@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:reg"]={"regu":[652859,916080],"rego":[1050580,86628]};

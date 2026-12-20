@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bti"]={"btiya":[1670449]};

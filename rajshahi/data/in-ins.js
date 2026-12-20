@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ins"]={"insanara":[1293356],"insar":[2069648,47446]};

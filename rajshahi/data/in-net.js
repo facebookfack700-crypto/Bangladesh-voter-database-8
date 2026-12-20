@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:net"]={"netria":[48805],"netajul":[184505],"netunjera":[424104],"netahar":[1023342,83260,145537],"netri":[1895026],"netridasi":[1909728]};

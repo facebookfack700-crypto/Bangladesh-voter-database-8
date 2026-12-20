@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pop"]={"popramanik":[22734,1463402,194919],"popisbor":[538884],"popular":[1190200],"popi":[1251496],"popul":[1540984],"popu":[2244212]};
